@@ -1,0 +1,90 @@
+*, 
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* FONTES */
+  --ff-sora: "Sora", sans-serif;
+  --ff-robotoMono: "Roboto Mono", monospace;
+  --ff-robotoFlex: "Roboto Flex", sans-serif;
+
+  /* NEGRITO */
+  --fw-base: 400;
+  --fw-md: 500;
+  --fw-bold: 800;
+
+  /* TAMANHO FONTE */
+  --f-results: 2rem;
+
+  --f-d-large: 4.6rem;
+  --f-d-medium: 2.5rem;
+  --f-d-small: 2rem;
+
+  --f-overline: 1rem;
+
+  --f-p-large: 1rem;
+  --f-p-medium: 0.875rem;
+  --f-p-small: 0.75rem;
+  --f-l-medium: 1.25rem;
+  --f-l-small: 1rem;
+
+  /* CORES */
+  --content-primary: #FFFFFF;
+  --content-secondary: #C7C9CC;
+  --content-tertiary: #D9D9D9;
+  --content-brand: #C58DE7;
+  --color-inverse: #030203;
+  --background-primary: #020202;
+  --background-secondary: #111012;
+  --background-tertiary: #24222E;
+  --background-brand: #C58DE7;
+  --background-gray: #3D3D3D;
+  --accent-pink: #D586E0;
+  --accent-blue: #91A1FA;
+  --accent-green: #77C0AF;
+  --accent-lime: #D1DC97;
+  --accent-red: #E9A9B3;
+  --gradient-border: linear-gradient(
+    to right,
+    #77C0AF 0%,
+    #D1DC97 14.84%,
+    #E9A9B3 32.15%,
+    #D586E0 65.79%,
+    #91A1FA 84.58%
+  );
+  --gradient-border-animated: conic-gradient(
+    #77C0AF 0%,
+    #D1DC97 15%,
+    #E9A9B3 32%,
+    #D586E0 65%,
+    #91A1FA 85%,
+    #77C0AF 100% /* Repetimos a primeira cor no final para o loop ser perfeito */
+  );
+  --gradient-background: linear-gradient(
+    to right,
+    #D586E0 0%,
+    #91A1FA 98.93%
+  );
+  --gradient-content: linear-gradient(
+    to right,
+    #C7C9CC 0%,
+    #3D3D3D 100%
+  );
+
+
+}
+
+body {
+  background-color: var(--background-primary);
+}
+
+.hidden {
+  display: none !important;
+}

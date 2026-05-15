@@ -1,0 +1,166 @@
+#section2-escolha {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  @media (max-width: 1180px) {
+    gap: 15px;
+  }
+  /*display: block;*/
+
+  flex: 1;
+  padding-block: 30px;
+
+  & #header-sorteio {
+    display: flex;
+    gap: 4px;
+    flex-direction: column;
+
+    & h3 {
+      color: var(--content-primary);
+      font: var(--fw-md) var(--f-l-medium)/150% var(--ff-robotoFlex);
+      text-transform: uppercase;
+    }
+
+    & p {
+      color: var(--content-secondary);
+      font: var(--fw-md) var(--f-p-large)/150% var(--ff-robotoFlex);
+    }
+  }
+
+  & form {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr 45%;
+    grid-template-rows: auto auto;
+    gap: 10px;
+
+    @media (max-width: 400px) {
+      width: fit-content;
+      margin-inline: auto;
+    }
+    
+    & div {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+
+      
+
+      & label {
+        color: var(--content-secondary);
+        font: var(--fw-md) var(--f-l-small)/150% var(--ff-robotoFlex);
+        text-transform: uppercase;
+      }
+
+      & input {
+        width: 86px;
+        height: 56px;
+        border-radius: 8px;
+
+        color: var(--content-primary);
+        font: var(--fw-md) var(--f-d-small)/130% var(--ff-sora);
+        text-align: center;
+
+        /* BORDA GRADIENTE */
+        outline: none;
+        border: 2px solid transparent;
+
+        /* 1. Estado Normal: Fundo #111012 e borda também #111012 */
+        background-image: 
+          linear-gradient(#111012, #111012), 
+          linear-gradient(#111012, #111012); 
+        
+        background-origin: border-box;
+        background-clip: padding-box, border-box;
+        
+        transition: all 0.3s ease;
+      }
+
+      & input:hover {
+        cursor: pointer;
+        background-image: 
+          linear-gradient(#111012, #111012), 
+          var(--gradient-border);
+      }
+
+      & input:focus {
+        cursor: pointer;
+        background-image: 
+          linear-gradient(#111012, #111012), 
+          var(--gradient-border);
+      }
+    }
+
+    & div:has(.switch) {
+      grid-column: 1/5;
+      grid-row: 2/3;
+
+      display: flex;
+      flex-direction: row;
+      gap: 8px;
+
+      & span {
+        color: var(--content-primary);
+        font: var(--fw-base) var(--f-p-medium)/150% var(--ff-robotoFlex);
+      }
+    }
+
+    /* TOGGLE */
+    /* Container do switch */
+    & div > .switch {
+
+      position: relative;
+      display: inline-block;
+      width: 30px;
+      height: 20px;
+
+      /* Esconde o checkbox padrão */
+      & > input { 
+        opacity: 0;
+        width: 0;
+        height: 0;
+      }
+
+      /* Slider (fundo) */
+      & > .slider {
+        position: absolute;
+        cursor: pointer;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #ccc;
+        transition: .4s;
+        border-radius: 16px;
+
+        /* Bolinha do toggle */
+        &:before {
+          position: absolute;
+          content: "";
+          height: 14px;
+          width: 14px;
+          left: 3px;
+          bottom: 3px;
+          background-color: white;
+          transition: .4s;
+          border-radius: 50%;
+        }
+      }
+
+      /* Cores quando ativado */
+      & > input:checked + .slider {
+        background-image: var(--gradient-background);
+
+        background-color: transparent;
+
+        /* Move a bolinha quando ativado - O SELETOR CORRETO AQUI */
+        &:before {
+          transform: translateX(9px);
+        }
+      }
+    }
+  }
+  
+}

@@ -1,0 +1,59 @@
+.button > button {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  text-transform: uppercase;
+  font: var(--fw-bold) var(--f-l-small)/150% var(--ff-robotoFlex);
+  background-color: var(--background-tertiary); /* Seu grafite */
+  color: var(--content-primary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  overflow: hidden; /* Esconde o gradiente que está "vazando" */
+  z-index: 1;
+
+}
+
+/* O fundo interno (capa) para manter a cor grafite por dentro */
+.button > button::after {
+  content: '';
+  position: absolute;
+  inset: 2px; /* Aqui você define a espessura da borda (2px) */
+  background: var(--background-tertiary);
+  border-radius: 8px;
+  z-index: -1;
+}
+
+/* O Gradiente que vai girar (A Borda Animada) */
+.button > button::before {
+  content: '';
+  position: absolute;
+  width: 150vw; 
+  height: 150vw; /* Bem alto para a rotação cobrir o botão todo */
+  background: var(--gradient-border-animated);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  animation: girarPerfeito 1.5s linear infinite;
+  z-index: -2;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+@keyframes girarPerfeito {
+  from { 
+    transform: translate(-50%, -50%) rotate(0deg); 
+  }
+  to { 
+    transform: translate(-50%, -50%) rotate(360deg); 
+  }
+}
+
+.button > button:hover::before {
+  opacity: 1;
+}

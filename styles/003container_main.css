@@ -1,0 +1,14 @@
+#container-main {
+  margin: 0 auto;
+  max-width: 1200px;
+
+
+  @media (max-width: 400px) {
+    max-width: 370px;
+  }
+
+  @media (max-width: 430px) {
+    height: auto;
+  }
+}
+

@@ -1,0 +1,120 @@
+#resultados {
+  color: var(--content-brand);
+  font: var(--fw-bold) var(--f-results)/150% var(--ff-robotoMono);
+
+  
+  
+  /* Centraliza o palco na tela */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+
+  & div {
+    width: 4rem;
+    height: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 28px;
+
+    overflow: hidden;
+    white-space: nowrap;
+
+    animation: abrirEspaco 0.6s ease-out forwards, containerAnimacao 3s ease, rotate 3s ease forwards;
+
+    @media (max-width: 400px) {
+      width: 10px;
+    }
+
+
+    & p {
+      animation: conteudo 3s ease forwards;
+
+      @media (max-width: 400px) {
+        font-size: 1.5rem;
+      }
+    }
+  }
+
+  
+}
+
+@keyframes containerAnimacao {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+    background-color: var(--content-brand);
+
+  }
+  20% {
+  }
+  50% {
+    transform: scale(1.25);
+    
+    background-color: var(--content-brand);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes conteudo {
+  0% {
+    color: var(--content-brand);
+    transform: rotate(0deg);
+  }
+  20% {
+  }
+  30% {
+    
+    color: var(--content-brand);
+  }
+  40% {
+    color: var(--color-inverse);
+  }
+  50% {
+
+  }
+  100% {
+    transform: rotate(-180deg);
+  }
+}
+
+@keyframes rotate {
+  0% {
+    rotate: 0deg;
+  }
+  100% {
+    rotate: 180deg;
+  }
+}
+
+@keyframes abrirEspaco {
+  0% {
+    /* Começa sem existir fisicamente */
+    width: 0px;
+    height: 0px;
+    margin: 0px;
+    opacity: 0;
+    transform: scale(0);
+  }
+  60% {
+    /* Aos 60% do tempo, ela já abriu todo o espaço, 
+       empurrando as outras de forma suave! */
+    width: 50px;       /* Tamanho final da bola */
+    height: 50px;      /* Tamanho final da bola */
+    margin: 10px;      /* Espaço entre as bolas */
+    opacity: 0.5;
+    transform: scale(0.8);
+  }
+  100% {
+    /* Termina de aparecer e brilhar */
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+    opacity: 1;
+    transform: scale(1);
+  }
+}

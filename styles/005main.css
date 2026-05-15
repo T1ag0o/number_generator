@@ -1,0 +1,120 @@
+main {
+  margin-inline: 10px;
+  margin-top: 50px;
+
+  display: flex;
+  gap: 20px;
+
+  @media (max-width: 400px) {
+    flex-direction: column;
+  }
+
+  & #section1 {
+
+    flex: 1;
+
+    & div:nth-child(1) {
+      @media (max-width: 1180px) {
+        width: fit-content;
+      }
+    }
+    
+    & div > p {
+      background: var(--gradient-content);
+
+      /* 2. Fazemos o fundo ser "cortado" pelo formato do texto */
+      -webkit-background-clip: text;
+      background-clip: text;
+
+      /* 3. Tornamos a cor original do texto transparente para o fundo aparecer */
+      -webkit-text-fill-color: transparent;
+      color: transparent; /* Fallback para navegadores antigos */
+
+      /* Estilos extras para destaque */
+      font-size: 3rem;
+      font-weight: bold;
+
+
+      text-transform: uppercase;
+      font: var(--fw-base) var(--f-p-large)/150% var(--ff-robotoMono);
+
+
+      @media (max-width: 400px) {
+        width: fit-content;
+      }
+
+      @media (max-width: 1180px) {
+        width: fit-content;
+      }
+    }
+
+    & div > h1 {
+
+      color: var(--content-primary);
+      text-transform: uppercase;
+      font: var(--fw-bold) var(--f-d-large)/130% var(--ff-sora);
+
+
+      
+
+      @media (max-width: 1180px) {
+        font-size: calc(var(--f-d-large) - 1.5rem);
+        width: fit-content;
+      }
+
+      @media (max-width: 400px) {
+        font-size: calc(var(--f-d-large) - 2.1rem);
+        width: fit-content;
+      }
+    }
+
+    & dl {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+      max-width: 360px;
+      margin-top: 20px;
+    }
+
+    & dl > div {
+      display: grid;
+      grid-template-columns: auto auto;
+      grid-template-rows: auto auto;
+    }
+
+    & dl > div::before {
+      content: "";
+      width: 1.25rem;
+      height: 1.25rem;
+      display: inline-block;
+
+      grid-column: 1/2;
+      grid-row: 1/2;
+
+      background-image: url(/assets/iconeLI.svg);
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      margin-right: 0.5rem;
+    }
+
+    & dl > div > dt  {
+      color: var(--content-brand);
+      font: var(--fw-md) var(--f-p-medium)/150% var(--ff-robotoFlex);
+
+      grid-column: 2/3;
+      grid-row: 1/2;
+    }
+
+    
+
+    & dl > div > dd {
+      color: var(--content-secondary);
+      font: var(--fw-md) var(--f-p-small)/150% var(--ff-robotoFlex);
+
+      grid-column: 2/3;
+      grid-row: 2/3;
+    }
+  }
+
+}

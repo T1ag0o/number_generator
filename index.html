@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Numbers</title>
+
+  
+  <link rel="stylesheet" href="styles/001index.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="container-main">
+
+    <header>
+
+      <img src="assets/logo.png" alt="">
+
+    </header>
+
+    <main>
+
+      <section id="section1">
+
+        <div>
+          <p>
+            Online - gratuito
+          </p>
+        </div>
+
+        <div>
+          <h1>Sorteador de números</h1>
+        </div>
+
+        <dl>
+          <div>
+            <dt>Como funciona o sorteador de números?</dt>
+            <dd>O sorteador utiliza um algoritmo de geração aleatória para criar números dentro do intervalo especificado pelo usuário.</dd>
+          </div>
+
+          <div>
+            <dt>Posso escolher o intervalo dos números?</dt>
+            <dd>Sim, você pode definir os valores mínimo e máximo para o intervalo dos números sorteados.</dd>
+          </div>
+        </dl>
+
+      </section>
+
+      <section id="section2-escolha">
+
+        <div id="header-sorteio">
+          <h3>
+            Quero sortear:
+          </h3>
+  
+          <p>
+            defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na tela. É rápido e fácil!
+          </p>
+
+        </div>
+
+        <form action="">
+
+          <div class="form-nums">
+            <label for="form_numero">Números</label>
+            <input type="text" id="numeros">
+          </div>
+
+          <div class="form-nums">
+            <label for="form_de">De</label>
+            <input type="text" id="de">
+          </div>
+
+          <div class="form-nums">
+            <label for="form_a">A</label>
+            <input type="text" id="a">
+          </div>
+
+
+          <div>
+
+            <label class="switch">
+              <input type="checkbox" id="switch-repetir">
+              <span class="slider"></span>
+            </label>
+            <span>Não repetir número</span>
+
+          </div>
+
+
+        </form>
+
+        <div class="button">
+
+          <button id="button-escolha">
+            Sortear 
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+
+
+        </div>
+
+      </section>
+
+      <section id="section2-resultado" class="hidden">
+
+        <div id="header-sorteio">
+          <h3>
+            Resultado do sorteio
+          </h3>
+  
+          <p id="informa-resultado">          
+          </p>
+
+        </div>
+
+        <div id="resultados">
+
+          
+
+
+        </div>
+
+        <div class="button">
+
+          <button id="button-resultado">
+            Sortear novamente
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+
+
+        </div>
+
+      </section>
+      
+
+    </main>
+    
+
+  </div>
+
+  <script src="scrips/index.js"></script>
+</body>
+</html>

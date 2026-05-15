@@ -1,0 +1,27 @@
+#section2-resultado {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  flex: 1;
+  padding-block: 30px;
+
+  & #header-sorteio {
+    display: flex;
+    gap: 4px;
+    flex-direction: column;
+    align-items: center;
+
+    & h3 {
+      color: var(--content-primary);
+      font: var(--fw-md) var(--f-l-medium)/150% var(--ff-robotoFlex);
+      text-transform: uppercase;
+    }
+
+    & p {
+      color: var(--content-secondary);
+      font: var(--fw-md) var(--f-p-large)/150% var(--ff-robotoFlex);
+    }
+  }
+  
+}
